@@ -33,6 +33,7 @@ Pesquisa aplicada sobre uma arquitetura que integra aquisição de dados com ESP
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
+| [GetHospeda](https://github.com/josevictoraraujorojas/GetHospeda) | API REST acadêmica de hospedagens, imóveis e reservas, com persistência relacional e migrações. | Java, Spring Boot, MySQL, JPA, Flyway |
 | [Achô](https://github.com/josevictoraraujorojas/acho_aplication) | Aplicativo de achados e perdidos com autenticação, publicações, busca e fluxo de devolução. | Flutter, Dart, Firebase, MVVM |
 | [Route Pires](https://github.com/josevictoraraujorojas/route_pires_flutter) | Aplicação acadêmica desenvolvida em equipe para mobilidade urbana e acompanhamento de solicitações. | Flutter, Dart, APIs REST, Firebase |
 | [Controle Financeiro](https://github.com/josevictoraraujorojas/Controle-Financeiro) | Projeto de Programação Orientada a Objetos para organização de despesas e metas. | Java, Swing, MVC, DAO |
